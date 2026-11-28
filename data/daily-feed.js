@@ -1,7 +1,7 @@
 // 电商+AI 内容库 · 每日动态 Feed（自动生成，勿手改）
-// 生成时间: 2026-11-28 15:13 (Asia/Shanghai)
+// 生成时间: 2026-11-29 03:48 (Asia/Shanghai)
 window.DAILY_FEED = {
-  "lastUpdate": "2026-11-28 15:13",
+  "lastUpdate": "2026-11-29 03:48",
   "hotTopics": [
     {
       "title": "利润增速降至 0.7%， 拼多多「申诉优赔」还要给商家补贴几十亿",
@@ -18,6 +18,13 @@ window.DAILY_FEED = {
       "source": "https://www.ifanr.com/1695788?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
+      "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+      "desc": "今日热点：对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+      "tag": "综合",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
       "title": "从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
       "desc": "今日热点：从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
       "tag": "综合",
@@ -30,13 +37,6 @@ window.DAILY_FEED = {
       "tag": "综合",
       "time": "今日",
       "source": "https://www.ifanr.com/1695936?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
-      "desc": "今日热点：德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1696001?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
@@ -131,6 +131,14 @@ window.DAILY_FEED = {
       "time": "今日推荐"
     },
     {
+      "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+      "desc": "今日热点：对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+      "tag": "综合",
+      "type": "topic",
+      "category": "trend",
+      "time": "今日推荐"
+    },
+    {
       "title": "从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
       "desc": "今日热点：从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
       "tag": "综合",
@@ -141,14 +149,6 @@ window.DAILY_FEED = {
     {
       "title": "启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展",
       "desc": "今日热点：启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展",
-      "tag": "综合",
-      "type": "topic",
-      "category": "trend",
-      "time": "今日推荐"
-    },
-    {
-      "title": "德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
-      "desc": "今日热点：德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
@@ -183,13 +183,6 @@ window.DAILY_FEED = {
       "tag": "品牌",
       "time": "今日",
       "source": "https://www.ifanr.com/1695848?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "半年亏5亿、自有品牌销售占3.6%，大润发凭什么留住顾客？",
-      "desc": "今日热点：半年亏5亿、自有品牌销售占3.6%，大润发凭什么留住顾客？",
-      "tag": "品牌",
-      "time": "今日",
-      "source": "https://www.tmtpost.com/8220992.html"
     }
   ],
   "contentMaterials": [
@@ -250,6 +243,34 @@ window.DAILY_FEED = {
       "category": "trend"
     },
     {
+      "source": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+      "hook": "你知道吗？对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "trend"
+    },
+    {
       "source": "从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
       "hook": "你知道吗？从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
@@ -300,34 +321,6 @@ window.DAILY_FEED = {
       ],
       "keyPoints": [
         "核心：启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
-    },
-    {
-      "source": "德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
-      "hook": "你知道吗？德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
