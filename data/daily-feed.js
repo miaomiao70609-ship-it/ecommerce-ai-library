@@ -1,7 +1,7 @@
 // 电商+AI 内容库 · 每日动态 Feed（自动生成，勿手改）
-// 生成时间: 2026-11-29 14:47 (Asia/Shanghai)
+// 生成时间: 2026-11-30 04:14 (Asia/Shanghai)
 window.DAILY_FEED = {
-  "lastUpdate": "2026-11-29 14:47",
+  "lastUpdate": "2026-11-30 04:14",
   "hotTopics": [
     {
       "title": "利润增速降至 0.7%， 拼多多「申诉优赔」还要给商家补贴几十亿",
@@ -185,11 +185,11 @@ window.DAILY_FEED = {
       "source": "https://www.ifanr.com/1695848?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "电商三巨头交出三季报：阿里拼生态、京东拼履约、拼多多拼供给",
-      "desc": "今日热点：电商三巨头交出三季报：阿里拼生态、京东拼履约、拼多多拼供给",
-      "tag": "阿里",
+      "title": "美团，画地为牢？",
+      "desc": "今日热点：美团，画地为牢？",
+      "tag": "美团",
       "time": "今日",
-      "source": "https://www.tmtpost.com/8221627.html"
+      "source": "https://www.tmtpost.com/8221641.html"
     }
   ],
   "contentMaterials": [
