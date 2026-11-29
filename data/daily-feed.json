@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-11-29 03:48",
+  "lastUpdate": "2026-11-29 14:47",
   "hotTopics": [
     {
       "title": "利润增速降至 0.7%， 拼多多「申诉优赔」还要给商家补贴几十亿",
@@ -60,18 +60,18 @@
       "source": "http://www.geekpark.net/news/374196"
     },
     {
-      "title": "跑分狂飙，实测翻车，刚发的 GPT-6.2 暴露了 OpenAI 的软肋",
-      "desc": "今日热点：跑分狂飙，实测翻车，刚发的 GPT-6.2 暴露了 OpenAI 的软肋",
-      "tag": "AI",
-      "time": "今日",
-      "source": "http://www.geekpark.net/news/374175"
-    },
-    {
       "title": "1.27 万亿美元，Anthropic 挂牌上市；吴泳铭：千问已在平头哥芯片训练下一代模型；苹果被曝自研 AI 智能体｜极客早知道",
       "desc": "今日热点：1.27 万亿美元，Anthropic 挂牌上市；吴泳铭：千问已在平头哥芯片训练下一代模型；苹果被曝自研 AI 智能体｜极客早知道",
       "tag": "AI",
       "time": "今日",
       "source": "http://www.geekpark.net/news/374235"
+    },
+    {
+      "title": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
+      "desc": "今日热点：谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
+      "tag": "AI",
+      "time": "今日",
+      "source": "http://www.geekpark.net/news/374627"
     }
   ],
   "insights": [
@@ -181,6 +181,13 @@
       "tag": "品牌",
       "time": "今日",
       "source": "https://www.ifanr.com/1695848?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "电商三巨头交出三季报：阿里拼生态、京东拼履约、拼多多拼供给",
+      "desc": "今日热点：电商三巨头交出三季报：阿里拼生态、京东拼履约、拼多多拼供给",
+      "tag": "阿里",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8221627.html"
     }
   ],
   "contentMaterials": [
