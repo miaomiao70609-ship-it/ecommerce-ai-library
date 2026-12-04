@@ -1,7 +1,7 @@
 // 电商+AI 内容库 · 每日动态 Feed（自动生成，勿手改）
-// 生成时间: 2026-12-03 22:52 (Asia/Shanghai)
+// 生成时间: 2026-12-04 21:18 (Asia/Shanghai)
 window.DAILY_FEED = {
-  "lastUpdate": "2026-12-03 22:52",
+  "lastUpdate": "2026-12-04 21:18",
   "hotTopics": [
     {
       "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
@@ -25,18 +25,18 @@ window.DAILY_FEED = {
       "source": "https://www.ifanr.com/1698142?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "影石 Ace Pro 3 体验：日常好用的扫街神器，「离经叛道」的运动相机",
-      "desc": "今日热点：影石 Ace Pro 3 体验：日常好用的扫街神器，「离经叛道」的运动相机",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1696169?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
       "title": "密码学要完了，你的密码也要完了｜附防范指南",
       "desc": "今日热点：密码学要完了，你的密码也要完了｜附防范指南",
       "tag": "综合",
       "time": "今日",
       "source": "https://www.ifanr.com/1697692?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？",
+      "desc": "今日热点：保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？",
+      "tag": "综合",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
@@ -46,6 +46,13 @@ window.DAILY_FEED = {
       "tag": "AI",
       "time": "今日",
       "source": "http://www.geekpark.net/news/374536"
+    },
+    {
+      "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
+      "desc": "今日热点：MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
+      "tag": "AI",
+      "time": "今日",
+      "source": "http://www.geekpark.net/news/374873"
     },
     {
       "title": "A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来",
@@ -67,23 +74,9 @@ window.DAILY_FEED = {
       "tag": "AI",
       "time": "今日",
       "source": "http://www.geekpark.net/news/374627"
-    },
-    {
-      "title": "成本低九成、开源权重：MAGI-2 带动视频模型进入大掀桌时代",
-      "desc": "今日热点：成本低九成、开源权重：MAGI-2 带动视频模型进入大掀桌时代",
-      "tag": "AI",
-      "time": "今日",
-      "source": "http://www.geekpark.net/news/374532"
     }
   ],
   "insights": [
-    {
-      "title": "从手腕到雪鞋，运动可穿戴探索下一个可能 | 对话 Heygo",
-      "desc": "今日热点：从手腕到雪鞋，运动可穿戴探索下一个可能 | 对话 Heygo",
-      "tag": "数据",
-      "time": "今日",
-      "source": "http://www.geekpark.net/news/374470"
-    },
     {
       "title": "全世界的密码学专家，被 AI 吓「应激」了",
       "desc": "今日热点：全世界的密码学专家，被 AI 吓「应激」了",
@@ -111,6 +104,13 @@ window.DAILY_FEED = {
       "tag": "用户",
       "time": "今日",
       "source": "http://www.geekpark.net/news/374753"
+    },
+    {
+      "title": "黄仁勋复职后首次主持全员大会：向员工道歉；iPhone Duo 零部件成本创历代 iPhone 新高；Anthropic 跌破发行价｜极客早知道",
+      "desc": "今日热点：黄仁勋复职后首次主持全员大会：向员工道歉；iPhone Duo 零部件成本创历代 iPhone 新高；Anthropic 跌破发行价｜极客早知道",
+      "tag": "数据",
+      "time": "今日",
+      "source": "http://www.geekpark.net/news/374500"
     }
   ],
   "topicIdeas": [
@@ -131,6 +131,14 @@ window.DAILY_FEED = {
       "time": "今日推荐"
     },
     {
+      "title": "吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考",
+      "desc": "今日热点：吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考",
+      "tag": "GMV",
+      "type": "topic",
+      "category": "trend",
+      "time": "今日推荐"
+    },
+    {
       "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
       "desc": "今日热点：早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
       "tag": "综合",
@@ -141,14 +149,6 @@ window.DAILY_FEED = {
     {
       "title": "骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
       "desc": "今日热点：骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
-      "tag": "综合",
-      "type": "topic",
-      "category": "trend",
-      "time": "今日推荐"
-    },
-    {
-      "title": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
-      "desc": "今日热点：跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
@@ -185,11 +185,11 @@ window.DAILY_FEED = {
       "source": "https://www.ifanr.com/1697968?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "大厂“模型自由”终结：一场用组织换数据的静默交易",
-      "desc": "今日热点：大厂“模型自由”终结：一场用组织换数据的静默交易",
-      "tag": "字节",
+      "title": "山姆忙着卖9.9元的奶茶，消费者买单吗？",
+      "desc": "今日热点：山姆忙着卖9.9元的奶茶，消费者买单吗？",
+      "tag": "品牌",
       "time": "今日",
-      "source": "https://www.tmtpost.com/8225051.html"
+      "source": "https://www.tmtpost.com/8229008.html"
     }
   ],
   "contentMaterials": [
@@ -250,6 +250,34 @@ window.DAILY_FEED = {
       "category": "trend"
     },
     {
+      "source": "吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考",
+      "hook": "你知道吗？吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "trend"
+    },
+    {
       "source": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
       "hook": "你知道吗？早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
@@ -300,34 +328,6 @@ window.DAILY_FEED = {
       ],
       "keyPoints": [
         "核心：骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
-    },
-    {
-      "source": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
-      "hook": "你知道吗？跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
