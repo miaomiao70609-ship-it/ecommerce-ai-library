@@ -1,7 +1,7 @@
 // 电商+AI 内容库 · 每日动态 Feed（自动生成，勿手改）
-// 生成时间: 2026-12-06 04:11 (Asia/Shanghai)
+// 生成时间: 2026-12-06 14:52 (Asia/Shanghai)
 window.DAILY_FEED = {
-  "lastUpdate": "2026-12-06 04:11",
+  "lastUpdate": "2026-12-06 14:52",
   "hotTopics": [
     {
       "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
@@ -18,6 +18,13 @@ window.DAILY_FEED = {
       "source": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
+      "title": "关店潮之后：摸索三年，超市是否摸出一条新路？",
+      "desc": "今日热点：关店潮之后：摸索三年，超市是否摸出一条新路？",
+      "tag": "平台",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8230211.html"
+    },
+    {
       "title": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
       "desc": "今日热点：跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
       "tag": "综合",
@@ -30,13 +37,6 @@ window.DAILY_FEED = {
       "tag": "综合",
       "time": "今日",
       "source": "https://www.ifanr.com/1697692?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
-      "desc": "今日热点：新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
