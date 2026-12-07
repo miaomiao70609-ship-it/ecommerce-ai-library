@@ -1,7 +1,7 @@
 // 电商+AI 内容库 · 每日动态 Feed（自动生成，勿手改）
-// 生成时间: 2026-12-07 04:11 (Asia/Shanghai)
+// 生成时间: 2026-12-07 15:25 (Asia/Shanghai)
 window.DAILY_FEED = {
-  "lastUpdate": "2026-12-07 04:11",
+  "lastUpdate": "2026-12-07 15:25",
   "hotTopics": [
     {
       "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
@@ -9,13 +9,6 @@ window.DAILY_FEED = {
       "tag": "综合",
       "time": "今日",
       "source": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
-      "desc": "今日热点：从行业分类与层级偏离度视角，看A股行业市盈率梯队",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.tmtpost.com/8230831.html"
     },
     {
       "title": "鸿蒙星光盛典把排面留给伙伴",
@@ -32,11 +25,18 @@ window.DAILY_FEED = {
       "source": "https://www.ifanr.com/1698142?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "密码学要完了，你的密码也要完了｜附防范指南",
-      "desc": "今日热点：密码学要完了，你的密码也要完了｜附防范指南",
+      "title": "一台国外买不到的理想 L9 Livis，让 200 万海外网友看傻了",
+      "desc": "今日热点：一台国外买不到的理想 L9 Livis，让 200 万海外网友看傻了",
       "tag": "综合",
       "time": "今日",
-      "source": "https://www.ifanr.com/1697692?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.ifanr.com/1699174?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+      "desc": "今日热点：新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+      "tag": "综合",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
@@ -139,16 +139,16 @@ window.DAILY_FEED = {
       "time": "今日推荐"
     },
     {
-      "title": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
-      "desc": "今日热点：从行业分类与层级偏离度视角，看A股行业市盈率梯队",
+      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "desc": "今日热点：早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-      "desc": "今日热点：早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "title": "鸿蒙星光盛典把排面留给伙伴",
+      "desc": "今日热点：鸿蒙星光盛典把排面留给伙伴",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
@@ -183,13 +183,6 @@ window.DAILY_FEED = {
       "tag": "财报",
       "time": "今日",
       "source": "http://www.geekpark.net/news/374869"
-    },
-    {
-      "title": "辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？",
-      "desc": "今日热点：辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？",
-      "tag": "上市",
-      "time": "今日",
-      "source": "https://www.tmtpost.com/8230834.html"
     }
   ],
   "contentMaterials": [
@@ -278,34 +271,6 @@ window.DAILY_FEED = {
       "category": "trend"
     },
     {
-      "source": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
-      "hook": "你知道吗？从行业分类与层级偏离度视角，看A股行业市盈率梯队，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊从行业分类与层级偏离度视角，看A股行业市盈率梯队，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：从行业分类与层级偏离度视角，看A股行业市盈率梯队",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
-    },
-    {
       "source": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
       "hook": "你知道吗？早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
@@ -328,6 +293,34 @@ window.DAILY_FEED = {
       ],
       "keyPoints": [
         "核心：早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "trend"
+    },
+    {
+      "source": "鸿蒙星光盛典把排面留给伙伴",
+      "hook": "你知道吗？鸿蒙星光盛典把排面留给伙伴，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊鸿蒙星光盛典把排面留给伙伴，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：鸿蒙星光盛典把排面留给伙伴",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
