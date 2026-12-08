@@ -1,7 +1,7 @@
 // 电商+AI 内容库 · 每日动态 Feed（自动生成，勿手改）
-// 生成时间: 2026-12-08 09:41 (Asia/Shanghai)
+// 生成时间: 2026-12-09 07:24 (Asia/Shanghai)
 window.DAILY_FEED = {
-  "lastUpdate": "2026-12-08 09:41",
+  "lastUpdate": "2026-12-09 07:24",
   "hotTopics": [
     {
       "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
@@ -18,13 +18,6 @@ window.DAILY_FEED = {
       "source": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "一台国外买不到的理想 L9 Livis，让 200 万海外网友看傻了",
-      "desc": "今日热点：一台国外买不到的理想 L9 Livis，让 200 万海外网友看傻了",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1699174?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
       "title": "64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科",
       "desc": "今日热点：64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科",
       "tag": "综合",
@@ -37,6 +30,13 @@ window.DAILY_FEED = {
       "tag": "综合",
       "time": "今日",
       "source": "https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "这次狼真来了！马斯克话音刚落，特斯拉 FSD 正式入华，定价 64000 元",
+      "desc": "今日热点：这次狼真来了！马斯克话音刚落，特斯拉 FSD 正式入华，定价 64000 元",
+      "tag": "综合",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1699164?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
@@ -176,6 +176,20 @@ window.DAILY_FEED = {
       "tag": "财报",
       "time": "今日",
       "source": "http://www.geekpark.net/news/374869"
+    },
+    {
+      "title": "14.77 万元起！吉利星越 L PLUS 上市，这次轮到蓝牌车卷配置了",
+      "desc": "今日热点：14.77 万元起！吉利星越 L PLUS 上市，这次轮到蓝牌车卷配置了",
+      "tag": "上市",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1699431?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "榜单公布｜深耕与价值向上，2026 EDGE AWARDS年度消费品牌榜单揭晓",
+      "desc": "今日热点：榜单公布｜深耕与价值向上，2026 EDGE AWARDS年度消费品牌榜单揭晓",
+      "tag": "品牌",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8233384.html"
     }
   ],
   "contentMaterials": [
