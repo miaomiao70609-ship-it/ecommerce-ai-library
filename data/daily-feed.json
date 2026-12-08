@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-07 15:25",
+  "lastUpdate": "2026-12-08 09:41",
   "hotTopics": [
     {
       "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
@@ -16,13 +16,6 @@
       "source": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
-      "desc": "今日热点：跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1698142?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
       "title": "一台国外买不到的理想 L9 Livis，让 200 万海外网友看傻了",
       "desc": "今日热点：一台国外买不到的理想 L9 Livis，让 200 万海外网友看傻了",
       "tag": "综合",
@@ -30,11 +23,18 @@
       "source": "https://www.ifanr.com/1699174?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
-      "desc": "今日热点：新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+      "title": "64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科",
+      "desc": "今日热点：64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科",
       "tag": "综合",
       "time": "今日",
-      "source": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.ifanr.com/1699290?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "iPhone 输入法的「恐怖谷」，其实一点不恐怖",
+      "desc": "今日热点：iPhone 输入法的「恐怖谷」，其实一点不恐怖",
+      "tag": "综合",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
@@ -53,11 +53,11 @@
       "source": "http://www.geekpark.net/news/374873"
     },
     {
-      "title": "A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来",
-      "desc": "今日热点：A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来",
+      "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+      "desc": "今日热点：2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
       "tag": "AI",
       "time": "今日",
-      "source": "http://www.geekpark.net/news/374635"
+      "source": "http://www.geekpark.net/news/375030"
     },
     {
       "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
@@ -67,11 +67,11 @@
       "source": "http://www.geekpark.net/news/374731"
     },
     {
-      "title": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
-      "desc": "今日热点：谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
+      "title": "机器人开始求签了，年轻人还想让它干点什么？",
+      "desc": "今日热点：机器人开始求签了，年轻人还想让它干点什么？",
       "tag": "AI",
       "time": "今日",
-      "source": "http://www.geekpark.net/news/374627"
+      "source": "http://www.geekpark.net/news/374784"
     }
   ],
   "insights": [
@@ -167,13 +167,6 @@
       "tag": "上市",
       "time": "今日",
       "source": "http://www.geekpark.net/news/374816"
-    },
-    {
-      "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
-      "desc": "今日热点：AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
-      "tag": "财报",
-      "time": "今日",
-      "source": "http://www.geekpark.net/news/374621"
     },
     {
       "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
