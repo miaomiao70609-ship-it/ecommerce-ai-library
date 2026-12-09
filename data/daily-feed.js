@@ -1,21 +1,28 @@
 // 电商+AI 内容库 · 每日动态 Feed（自动生成，勿手改）
-// 生成时间: 2026-12-09 07:24 (Asia/Shanghai)
+// 生成时间: 2026-12-09 18:43 (Asia/Shanghai)
 window.DAILY_FEED = {
-  "lastUpdate": "2026-12-09 07:24",
+  "lastUpdate": "2026-12-09 18:43",
   "hotTopics": [
     {
-      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-      "desc": "今日热点：早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-      "tag": "综合",
+      "title": "安卓秒变Steam掌机！教你把PC游戏放进口袋",
+      "desc": "今日热点：安卓秒变Steam掌机！教你把PC游戏放进口袋",
+      "tag": "ROI",
       "time": "今日",
-      "source": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.ifanr.com/1699851?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "鸿蒙星光盛典把排面留给伙伴",
-      "desc": "今日热点：鸿蒙星光盛典把排面留给伙伴",
+      "title": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
+      "desc": "今日热点：早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
       "tag": "综合",
       "time": "今日",
-      "source": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意",
+      "desc": "今日热点：极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意",
+      "tag": "综合",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1699901?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
       "title": "64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科",
@@ -30,22 +37,29 @@ window.DAILY_FEED = {
       "tag": "综合",
       "time": "今日",
       "source": "https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "这次狼真来了！马斯克话音刚落，特斯拉 FSD 正式入华，定价 64000 元",
-      "desc": "今日热点：这次狼真来了！马斯克话音刚落，特斯拉 FSD 正式入华，定价 64000 元",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1699164?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
+    {
+      "title": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？",
+      "desc": "今日热点：对话即梦 AI：500 天后，视频能像文字一样被编辑吗？",
+      "tag": "AI",
+      "time": "今日",
+      "source": "http://www.geekpark.net/news/375098"
+    },
     {
       "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
       "desc": "今日热点：20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
       "tag": "AI",
       "time": "今日",
       "source": "http://www.geekpark.net/news/374937"
+    },
+    {
+      "title": "姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？",
+      "desc": "今日热点：姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？",
+      "tag": "AI",
+      "time": "今日",
+      "source": "http://www.geekpark.net/news/375094"
     },
     {
       "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
@@ -55,25 +69,11 @@ window.DAILY_FEED = {
       "source": "http://www.geekpark.net/news/374873"
     },
     {
-      "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
-      "desc": "今日热点：2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+      "title": "字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道",
+      "desc": "今日热点：字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道",
       "tag": "AI",
       "time": "今日",
-      "source": "http://www.geekpark.net/news/375030"
-    },
-    {
-      "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
-      "desc": "今日热点：Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
-      "tag": "AI",
-      "time": "今日",
-      "source": "http://www.geekpark.net/news/374731"
-    },
-    {
-      "title": "机器人开始求签了，年轻人还想让它干点什么？",
-      "desc": "今日热点：机器人开始求签了，年轻人还想让它干点什么？",
-      "tag": "AI",
-      "time": "今日",
-      "source": "http://www.geekpark.net/news/374784"
+      "source": "http://www.geekpark.net/news/375087"
     }
   ],
   "insights": [
@@ -85,13 +85,6 @@ window.DAILY_FEED = {
       "source": "http://www.geekpark.net/news/374938"
     },
     {
-      "title": "全世界的密码学专家，被 AI 吓「应激」了",
-      "desc": "今日热点：全世界的密码学专家，被 AI 吓「应激」了",
-      "tag": "数据",
-      "time": "今日",
-      "source": "http://www.geekpark.net/news/374698"
-    },
-    {
       "title": "与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道",
       "desc": "今日热点：与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道",
       "tag": "数据",
@@ -99,18 +92,25 @@ window.DAILY_FEED = {
       "source": "http://www.geekpark.net/news/374705"
     },
     {
-      "title": "一家百年美妆公司的科技长期主义",
-      "desc": "今日热点：一家百年美妆公司的科技长期主义",
-      "tag": "数据",
-      "time": "今日",
-      "source": "http://www.geekpark.net/news/374687"
-    },
-    {
       "title": "1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线",
       "desc": "今日热点：1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线",
       "tag": "用户",
       "time": "今日",
       "source": "http://www.geekpark.net/news/374753"
+    },
+    {
+      "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
+      "desc": "今日热点：AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
+      "tag": "数据",
+      "time": "今日",
+      "source": "http://www.geekpark.net/news/374941"
+    },
+    {
+      "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
+      "desc": "今日热点：英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
+      "tag": "数据",
+      "time": "今日",
+      "source": "http://www.geekpark.net/news/374758"
     }
   ],
   "topicIdeas": [
@@ -131,24 +131,24 @@ window.DAILY_FEED = {
       "time": "今日推荐"
     },
     {
-      "title": "三十而立前夜, 广汽在广州车展交了一份怎样的答卷?",
-      "desc": "今日热点：三十而立前夜, 广汽在广州车展交了一份怎样的答卷?",
-      "tag": "数据",
+      "title": "安卓秒变Steam掌机！教你把PC游戏放进口袋",
+      "desc": "今日热点：安卓秒变Steam掌机！教你把PC游戏放进口袋",
+      "tag": "ROI",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-      "desc": "今日热点：早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "title": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
+      "desc": "今日热点：早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
       "tag": "综合",
       "type": "topic",
-      "category": "trend",
+      "category": "photo",
       "time": "今日推荐"
     },
     {
-      "title": "鸿蒙星光盛典把排面留给伙伴",
-      "desc": "今日热点：鸿蒙星光盛典把排面留给伙伴",
+      "title": "极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意",
+      "desc": "今日热点：极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
@@ -183,13 +183,6 @@ window.DAILY_FEED = {
       "tag": "上市",
       "time": "今日",
       "source": "https://www.ifanr.com/1699431?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "榜单公布｜深耕与价值向上，2026 EDGE AWARDS年度消费品牌榜单揭晓",
-      "desc": "今日热点：榜单公布｜深耕与价值向上，2026 EDGE AWARDS年度消费品牌榜单揭晓",
-      "tag": "品牌",
-      "time": "今日",
-      "source": "https://www.tmtpost.com/8233384.html"
     }
   ],
   "contentMaterials": [
@@ -250,14 +243,14 @@ window.DAILY_FEED = {
       "category": "photo"
     },
     {
-      "source": "三十而立前夜, 广汽在广州车展交了一份怎样的答卷?",
-      "hook": "你知道吗？三十而立前夜, 广汽在广州车展交了一份怎样的答卷?，背后藏着电商人必须看懂的信号。",
+      "source": "安卓秒变Steam掌机！教你把PC游戏放进口袋",
+      "hook": "你知道吗？安卓秒变Steam掌机！教你把PC游戏放进口袋，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊三十而立前夜, 广汽在广州车展交了一份怎样的答卷?，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊安卓秒变Steam掌机！教你把PC游戏放进口袋，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -271,21 +264,21 @@ window.DAILY_FEED = {
         }
       ],
       "keyPoints": [
-        "核心：三十而立前夜, 广汽在广州车展交了一份怎样的答卷?",
+        "核心：安卓秒变Steam掌机！教你把PC游戏放进口袋",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
       "category": "trend"
     },
     {
-      "source": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-      "hook": "你知道吗？早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排，背后藏着电商人必须看懂的信号。",
+      "source": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
+      "hook": "你知道吗？早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -299,21 +292,21 @@ window.DAILY_FEED = {
         }
       ],
       "keyPoints": [
-        "核心：早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+        "核心：早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
+      "category": "photo"
     },
     {
-      "source": "鸿蒙星光盛典把排面留给伙伴",
-      "hook": "你知道吗？鸿蒙星光盛典把排面留给伙伴，背后藏着电商人必须看懂的信号。",
+      "source": "极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意",
+      "hook": "你知道吗？极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊鸿蒙星光盛典把排面留给伙伴，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -327,7 +320,7 @@ window.DAILY_FEED = {
         }
       ],
       "keyPoints": [
-        "核心：鸿蒙星光盛典把排面留给伙伴",
+        "核心：极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
