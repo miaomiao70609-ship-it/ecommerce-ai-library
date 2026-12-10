@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-09 18:43",
+  "lastUpdate": "2026-12-10 10:45",
   "hotTopics": [
     {
       "title": "安卓秒变Steam掌机！教你把PC游戏放进口袋",
@@ -30,11 +30,11 @@
       "source": "https://www.ifanr.com/1699290?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "iPhone 输入法的「恐怖谷」，其实一点不恐怖",
-      "desc": "今日热点：iPhone 输入法的「恐怖谷」，其实一点不恐怖",
+      "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+      "desc": "今日热点：国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
       "tag": "综合",
       "time": "今日",
-      "source": "https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
@@ -60,18 +60,18 @@
       "source": "http://www.geekpark.net/news/375094"
     },
     {
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "desc": "今日热点：17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "tag": "AI",
+      "time": "今日",
+      "source": "http://www.geekpark.net/news/375149"
+    },
+    {
       "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
       "desc": "今日热点：MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
       "tag": "AI",
       "time": "今日",
       "source": "http://www.geekpark.net/news/374873"
-    },
-    {
-      "title": "字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道",
-      "desc": "今日热点：字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道",
-      "tag": "AI",
-      "time": "今日",
-      "source": "http://www.geekpark.net/news/375087"
     }
   ],
   "insights": [
@@ -83,11 +83,11 @@
       "source": "http://www.geekpark.net/news/374938"
     },
     {
-      "title": "与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道",
-      "desc": "今日热点：与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道",
+      "title": "英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道",
+      "desc": "今日热点：英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道",
       "tag": "数据",
       "time": "今日",
-      "source": "http://www.geekpark.net/news/374705"
+      "source": "http://www.geekpark.net/news/375151"
     },
     {
       "title": "1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线",
@@ -174,6 +174,13 @@
       "tag": "财报",
       "time": "今日",
       "source": "http://www.geekpark.net/news/374869"
+    },
+    {
+      "title": "Edge AI Daily 早报（12月10日）",
+      "desc": "今日热点：Edge AI Daily 早报（12月10日）",
+      "tag": "字节",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8234772.html"
     },
     {
       "title": "14.77 万元起！吉利星越 L PLUS 上市，这次轮到蓝牌车卷配置了",
