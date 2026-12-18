@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-18 01:50",
+  "lastUpdate": "2026-12-18 12:49",
   "hotTopics": [
     {
       "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
@@ -39,11 +39,25 @@
   ],
   "aiTools": [
     {
+      "title": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
+      "desc": "今日热点：【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
+      "tag": "AI",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8245032.html"
+    },
+    {
       "title": "Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain",
       "desc": "今日热点：Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain",
       "tag": "AI",
       "time": "今日",
       "source": "https://www.tmtpost.com/8245002.html"
+    },
+    {
+      "title": "Edge AI Daily 早报（12月18日）",
+      "desc": "今日热点：Edge AI Daily 早报（12月18日）",
+      "tag": "AI",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8245130.html"
     },
     {
       "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
@@ -53,28 +67,21 @@
       "source": "https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
-      "desc": "今日热点：ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
-      "tag": "AI",
+      "title": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+      "desc": "今日热点：早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+      "tag": "大模型",
       "time": "今日",
-      "source": "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
-      "desc": "今日热点：GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
-      "tag": "AI",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
-      "desc": "今日热点：刚刚，Gemini 又发新模型，但这次不敢给你用",
-      "tag": "AI",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "insights": [
+    {
+      "title": "创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海",
+      "desc": "今日热点：创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海",
+      "tag": "数据",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8244613.html"
+    },
     {
       "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
       "desc": "今日热点：机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
@@ -83,22 +90,28 @@
       "source": "https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "从可选到必选，液冷正在改写数据中心建设逻辑丨ToB产业观察",
-      "desc": "今日热点：从可选到必选，液冷正在改写数据中心建设逻辑丨ToB产业观察",
-      "tag": "数据",
+      "title": "你的2026B站年度报告来啦",
+      "desc": "今日热点：你的2026B站年度报告来啦",
+      "tag": "报告",
       "time": "今日",
-      "source": "https://www.tmtpost.com/8244443.html"
+      "source": ""
+    },
+    {
+      "title": "晒晒我的B站年度报告",
+      "desc": "今日热点：晒晒我的B站年度报告",
+      "tag": "报告",
+      "time": "今日",
+      "source": ""
+    },
+    {
+      "title": "异于天堂超前体验报告",
+      "desc": "今日热点：异于天堂超前体验报告",
+      "tag": "报告",
+      "time": "今日",
+      "source": ""
     }
   ],
   "topicIdeas": [
-    {
-      "title": "二手电商三国杀：闲鱼守江山、转转抢地盘、万物新生赚辛苦钱",
-      "desc": "今日热点：二手电商三国杀：闲鱼守江山、转转抢地盘、万物新生赚辛苦钱",
-      "tag": "电商",
-      "type": "topic",
-      "category": "trend",
-      "time": "今日推荐"
-    },
     {
       "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
       "desc": "今日热点：XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
@@ -130,6 +143,14 @@
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
+    },
+    {
+      "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
+      "desc": "今日热点：英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
+      "tag": "综合",
+      "type": "topic",
+      "category": "trend",
+      "time": "今日推荐"
     }
   ],
   "competitorNews": [
@@ -149,34 +170,6 @@
     }
   ],
   "contentMaterials": [
-    {
-      "source": "二手电商三国杀：闲鱼守江山、转转抢地盘、万物新生赚辛苦钱",
-      "hook": "你知道吗？二手电商三国杀：闲鱼守江山、转转抢地盘、万物新生赚辛苦钱，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊二手电商三国杀：闲鱼守江山、转转抢地盘、万物新生赚辛苦钱，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：二手电商三国杀：闲鱼守江山、转转抢地盘、万物新生赚辛苦钱",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
-    },
     {
       "source": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
       "hook": "你知道吗？XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来，背后藏着电商人必须看懂的信号。",
@@ -284,6 +277,34 @@
       ],
       "keyPoints": [
         "核心：《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "trend"
+    },
+    {
+      "source": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
+      "hook": "你知道吗？英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
