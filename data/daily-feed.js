@@ -1,8 +1,15 @@
 // 电商+AI 内容库 · 每日动态 Feed（自动生成，勿手改）
-// 生成时间: 2026-12-19 12:40 (Asia/Shanghai)
+// 生成时间: 2026-12-20 00:49 (Asia/Shanghai)
 window.DAILY_FEED = {
-  "lastUpdate": "2026-12-19 12:40",
+  "lastUpdate": "2026-12-20 00:49",
   "hotTopics": [
+    {
+      "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+      "desc": "今日热点：升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+      "tag": "平台",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8246775.html"
+    },
     {
       "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
       "desc": "今日热点：XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
@@ -30,23 +37,9 @@ window.DAILY_FEED = {
       "tag": "综合",
       "time": "今日",
       "source": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "给汽车智驾开会员，为什么让人这么别扭？",
-      "desc": "今日热点：给汽车智驾开会员，为什么让人这么别扭？",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1702556?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
-    {
-      "title": "Edge AI Daily 早报（12月19日）",
-      "desc": "今日热点：Edge AI Daily 早报（12月19日）",
-      "tag": "AI",
-      "time": "今日",
-      "source": "https://www.tmtpost.com/8246327.html"
-    },
     {
       "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
       "desc": "今日热点：早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
@@ -69,6 +62,13 @@ window.DAILY_FEED = {
       "source": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
+      "title": "【数智周报】  中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
+      "desc": "今日热点：【数智周报】  中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
+      "tag": "豆包",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8246516.html"
+    },
+    {
       "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
       "desc": "今日热点：刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
       "tag": "AI",
@@ -78,6 +78,13 @@ window.DAILY_FEED = {
   ],
   "insights": [
     {
+      "title": "“物流有数”上线：国家级物流平台先从“联接”做起",
+      "desc": "今日热点：“物流有数”上线：国家级物流平台先从“联接”做起",
+      "tag": "数据",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8246746.html"
+    },
+    {
       "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
       "desc": "今日热点：机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
       "tag": "数据",
@@ -85,14 +92,29 @@ window.DAILY_FEED = {
       "source": "https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "机器人数据的下一道关：标准与流动",
-      "desc": "今日热点：机器人数据的下一道关：标准与流动",
-      "tag": "数据",
+      "title": "领克十周年，192万用户之后的增长命题",
+      "desc": "今日热点：领克十周年，192万用户之后的增长命题",
+      "tag": "用户",
       "time": "今日",
-      "source": "https://www.tmtpost.com/8238446.html"
+      "source": "https://www.tmtpost.com/8246252.html"
+    },
+    {
+      "title": "再看亿遍你的B站年度报告",
+      "desc": "今日热点：再看亿遍你的B站年度报告",
+      "tag": "报告",
+      "time": "今日",
+      "source": ""
     }
   ],
   "topicIdeas": [
+    {
+      "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+      "desc": "今日热点：升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+      "tag": "平台",
+      "type": "topic",
+      "category": "trend",
+      "time": "今日推荐"
+    },
     {
       "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
       "desc": "今日热点：XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
@@ -124,26 +146,53 @@ window.DAILY_FEED = {
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
-    },
-    {
-      "title": "给汽车智驾开会员，为什么让人这么别扭？",
-      "desc": "今日热点：给汽车智驾开会员，为什么让人这么别扭？",
-      "tag": "综合",
-      "type": "topic",
-      "category": "trend",
-      "time": "今日推荐"
     }
   ],
   "competitorNews": [
     {
-      "title": "大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑",
-      "desc": "今日热点：大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑",
+      "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+      "desc": "今日热点：AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
       "tag": "字节",
       "time": "今日",
-      "source": "https://www.tmtpost.com/8245726.html"
+      "source": "https://www.tmtpost.com/8245322.html"
+    },
+    {
+      "title": "在欧洲，亚马逊开始学习拼多多",
+      "desc": "今日热点：在欧洲，亚马逊开始学习拼多多",
+      "tag": "拼多多",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8246313.html"
     }
   ],
   "contentMaterials": [
+    {
+      "source": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+      "hook": "你知道吗？升级！北京日报智源GEO首批加入百度百科可信知识共建联盟，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊升级！北京日报智源GEO首批加入百度百科可信知识共建联盟，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "trend"
+    },
     {
       "source": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
       "hook": "你知道吗？XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来，背后藏着电商人必须看懂的信号。",
@@ -251,34 +300,6 @@ window.DAILY_FEED = {
       ],
       "keyPoints": [
         "核心：刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
-    },
-    {
-      "source": "给汽车智驾开会员，为什么让人这么别扭？",
-      "hook": "你知道吗？给汽车智驾开会员，为什么让人这么别扭？，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊给汽车智驾开会员，为什么让人这么别扭？，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：给汽车智驾开会员，为什么让人这么别扭？",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
