@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-20 00:49",
+  "lastUpdate": "2026-12-20 12:29",
   "hotTopics": [
     {
       "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
@@ -39,6 +39,27 @@
   ],
   "aiTools": [
     {
+      "title": "Edge AI Daily 早报（12月20日）",
+      "desc": "今日热点：Edge AI Daily 早报（12月20日）",
+      "tag": "AI",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8246828.html"
+    },
+    {
+      "title": "《叙世沙》首曝概念PV｜沙中世界",
+      "desc": "今日热点：《叙世沙》首曝概念PV｜沙中世界",
+      "tag": "AI",
+      "time": "今日",
+      "source": ""
+    },
+    {
+      "title": "小时候我就这样打架",
+      "desc": "今日热点：小时候我就这样打架",
+      "tag": "可灵",
+      "time": "今日",
+      "source": ""
+    },
+    {
       "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
       "desc": "今日热点：早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
       "tag": "AI",
@@ -51,27 +72,6 @@
       "tag": "大模型",
       "time": "今日",
       "source": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-      "desc": "今日热点：Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-      "tag": "AI",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "【数智周报】  中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
-      "desc": "今日热点：【数智周报】  中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
-      "tag": "豆包",
-      "time": "今日",
-      "source": "https://www.tmtpost.com/8246516.html"
-    },
-    {
-      "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-      "desc": "今日热点：刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-      "tag": "AI",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "insights": [
@@ -88,23 +88,17 @@
       "tag": "数据",
       "time": "今日",
       "source": "https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "领克十周年，192万用户之后的增长命题",
-      "desc": "今日热点：领克十周年，192万用户之后的增长命题",
-      "tag": "用户",
-      "time": "今日",
-      "source": "https://www.tmtpost.com/8246252.html"
-    },
-    {
-      "title": "再看亿遍你的B站年度报告",
-      "desc": "今日热点：再看亿遍你的B站年度报告",
-      "tag": "报告",
-      "time": "今日",
-      "source": ""
     }
   ],
   "topicIdeas": [
+    {
+      "title": "马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】",
+      "desc": "今日热点：马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】",
+      "tag": "直播",
+      "type": "topic",
+      "category": "live",
+      "time": "今日推荐"
+    },
     {
       "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
       "desc": "今日热点：升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
@@ -136,14 +130,6 @@
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
-    },
-    {
-      "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-      "desc": "今日热点：刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-      "tag": "综合",
-      "type": "topic",
-      "category": "trend",
-      "time": "今日推荐"
     }
   ],
   "competitorNews": [
@@ -163,6 +149,34 @@
     }
   ],
   "contentMaterials": [
+    {
+      "source": "马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】",
+      "hook": "你知道吗？马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "live"
+    },
     {
       "source": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
       "hook": "你知道吗？升级！北京日报智源GEO首批加入百度百科可信知识共建联盟，背后藏着电商人必须看懂的信号。",
@@ -270,34 +284,6 @@
       ],
       "keyPoints": [
         "核心：地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
-    },
-    {
-      "source": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-      "hook": "你知道吗？刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
