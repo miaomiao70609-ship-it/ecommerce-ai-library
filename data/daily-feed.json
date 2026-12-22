@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-22 04:57",
+  "lastUpdate": "2026-12-22 14:12",
   "hotTopics": [
     {
-      "title": "139.9 万元起！限量 99 台，极氪 009 实现售价「三连跳」",
-      "desc": "今日热点：139.9 万元起！限量 99 台，极氪 009 实现售价「三连跳」",
+      "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+      "desc": "今日热点：上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
       "tag": "综合",
       "time": "今日",
-      "source": "https://www.ifanr.com/1702886?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
       "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
@@ -30,11 +30,11 @@
       "source": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
-      "desc": "今日热点：vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+      "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+      "desc": "今日热点：终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
       "tag": "综合",
       "time": "今日",
-      "source": "https://www.ifanr.com/1702793?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
@@ -46,39 +46,47 @@
       "source": "https://www.tmtpost.com/8248645.html"
     },
     {
-      "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
-      "desc": "今日热点：早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+      "title": "【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉",
+      "desc": "今日热点：【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.tmtpost.com/8248578.html"
     },
     {
-      "title": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
-      "desc": "今日热点：早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
-      "tag": "大模型",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-      "desc": "今日热点：Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+      "title": "Edge AI Daily 早报（12月22日）",
+      "desc": "今日热点：Edge AI Daily 早报（12月22日）",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.tmtpost.com/8248688.html"
     },
     {
-      "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-      "desc": "今日热点：刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+      "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+      "desc": "今日热点：早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
+      "desc": "今日热点：Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
+      "tag": "AI",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8249081.html"
     }
   ],
-  "insights": [],
+  "insights": [
+    {
+      "title": "DeepSeek将向普通用户收费",
+      "desc": "今日热点：DeepSeek将向普通用户收费",
+      "tag": "用户",
+      "time": "今日",
+      "source": ""
+    }
+  ],
   "topicIdeas": [
     {
-      "title": "139.9 万元起！限量 99 台，极氪 009 实现售价「三连跳」",
-      "desc": "今日热点：139.9 万元起！限量 99 台，极氪 009 实现售价「三连跳」",
+      "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+      "desc": "今日热点：上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
@@ -109,8 +117,8 @@
       "time": "今日推荐"
     },
     {
-      "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
-      "desc": "今日热点：vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+      "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+      "desc": "今日热点：终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
@@ -126,23 +134,23 @@
       "source": "https://www.ifanr.com/1702919?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "中国品牌正在改写商场的鄙视链",
-      "desc": "今日热点：中国品牌正在改写商场的鄙视链",
+      "title": "五粮液年轻化：跳出宴席，奔赴年轻人的生活现场",
+      "desc": "今日热点：五粮液年轻化：跳出宴席，奔赴年轻人的生活现场",
       "tag": "品牌",
       "time": "今日",
-      "source": "https://www.tmtpost.com/8248030.html"
+      "source": "https://www.tmtpost.com/8248992.html"
     }
   ],
   "contentMaterials": [
     {
-      "source": "139.9 万元起！限量 99 台，极氪 009 实现售价「三连跳」",
-      "hook": "你知道吗？139.9 万元起！限量 99 台，极氪 009 实现售价「三连跳」，背后藏着电商人必须看懂的信号。",
+      "source": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+      "hook": "你知道吗？上岛送 Token！全国首个「Token自由岛」开服了，速来打卡，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊139.9 万元起！限量 99 台，极氪 009 实现售价「三连跳」，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊上岛送 Token！全国首个「Token自由岛」开服了，速来打卡，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -156,7 +164,7 @@
         }
       ],
       "keyPoints": [
-        "核心：139.9 万元起！限量 99 台，极氪 009 实现售价「三连跳」",
+        "核心：上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
@@ -247,14 +255,14 @@
       "category": "trend"
     },
     {
-      "source": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
-      "hook": "你知道吗？vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」，背后藏着电商人必须看懂的信号。",
+      "source": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+      "hook": "你知道吗？终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -268,7 +276,7 @@
         }
       ],
       "keyPoints": [
-        "核心：vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+        "核心：终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
