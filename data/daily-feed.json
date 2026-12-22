@@ -1,19 +1,19 @@
 {
-  "lastUpdate": "2026-12-22 14:12",
+  "lastUpdate": "2026-12-23 03:00",
   "hotTopics": [
+    {
+      "title": "使用 Claude 的最好方法就是卸载 Claude",
+      "desc": "今日热点：使用 Claude 的最好方法就是卸载 Claude",
+      "tag": "综合",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1703684?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
     {
       "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
       "desc": "今日热点：上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
       "tag": "综合",
       "time": "今日",
       "source": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
-      "desc": "今日热点：地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
       "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
@@ -23,42 +23,21 @@
       "source": "https://www.ifanr.com/1702827?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-      "desc": "今日热点：刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
       "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
       "desc": "今日热点：终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
       "tag": "综合",
       "time": "今日",
       "source": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+      "desc": "今日热点：vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+      "tag": "综合",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1702793?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
-    {
-      "title": "China’s “Mini Four-wheelers” Now a Hot Commodity in Global Markets",
-      "desc": "今日热点：China’s “Mini Four-wheelers” Now a Hot Commodity in Global Markets",
-      "tag": "AI",
-      "time": "今日",
-      "source": "https://www.tmtpost.com/8248645.html"
-    },
-    {
-      "title": "【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉",
-      "desc": "今日热点：【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉",
-      "tag": "AI",
-      "time": "今日",
-      "source": "https://www.tmtpost.com/8248578.html"
-    },
-    {
-      "title": "Edge AI Daily 早报（12月22日）",
-      "desc": "今日热点：Edge AI Daily 早报（12月22日）",
-      "tag": "AI",
-      "time": "今日",
-      "source": "https://www.tmtpost.com/8248688.html"
-    },
     {
       "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
       "desc": "今日热点：早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
@@ -67,14 +46,49 @@
       "source": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
-      "desc": "今日热点：Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
+      "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+      "desc": "今日热点：早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.tmtpost.com/8249081.html"
+      "source": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "OpenAI和Anthropic联手捅破一层纸：比特币暴跌背后，真正倒计时的到底是什么？",
+      "desc": "今日热点：OpenAI和Anthropic联手捅破一层纸：比特币暴跌背后，真正倒计时的到底是什么？",
+      "tag": "AI",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8241162.html"
+    },
+    {
+      "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+      "desc": "今日热点：刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+      "tag": "AI",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+      "desc": "今日热点：AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+      "tag": "AI",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "insights": [
+    {
+      "title": "心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事",
+      "desc": "今日热点：心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事",
+      "tag": "数据",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8249666.html"
+    },
+    {
+      "title": "中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知",
+      "desc": "今日热点：中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知",
+      "tag": "用户",
+      "time": "今日",
+      "source": "https://www.tmtpost.com/8249679.html"
+    },
     {
       "title": "DeepSeek将向普通用户收费",
       "desc": "今日热点：DeepSeek将向普通用户收费",
@@ -85,16 +99,16 @@
   ],
   "topicIdeas": [
     {
-      "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
-      "desc": "今日热点：上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+      "title": "使用 Claude 的最好方法就是卸载 Claude",
+      "desc": "今日热点：使用 Claude 的最好方法就是卸载 Claude",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
-      "desc": "今日热点：地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
+      "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+      "desc": "今日热点：上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
@@ -109,16 +123,16 @@
       "time": "今日推荐"
     },
     {
-      "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-      "desc": "今日热点：刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
+      "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+      "desc": "今日热点：终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
-      "desc": "今日热点：终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+      "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+      "desc": "今日热点：vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
@@ -134,14 +148,42 @@
       "source": "https://www.ifanr.com/1702919?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "五粮液年轻化：跳出宴席，奔赴年轻人的生活现场",
-      "desc": "今日热点：五粮液年轻化：跳出宴席，奔赴年轻人的生活现场",
-      "tag": "品牌",
+      "title": "谁能吃到最大的“追觅红利”？",
+      "desc": "今日热点：谁能吃到最大的“追觅红利”？",
+      "tag": "京东",
       "time": "今日",
-      "source": "https://www.tmtpost.com/8248992.html"
+      "source": "https://www.tmtpost.com/8249502.html"
     }
   ],
   "contentMaterials": [
+    {
+      "source": "使用 Claude 的最好方法就是卸载 Claude",
+      "hook": "你知道吗？使用 Claude 的最好方法就是卸载 Claude，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊使用 Claude 的最好方法就是卸载 Claude，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：使用 Claude 的最好方法就是卸载 Claude",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "trend"
+    },
     {
       "source": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
       "hook": "你知道吗？上岛送 Token！全国首个「Token自由岛」开服了，速来打卡，背后藏着电商人必须看懂的信号。",
@@ -165,34 +207,6 @@
       ],
       "keyPoints": [
         "核心：上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
-    },
-    {
-      "source": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
-      "hook": "你知道吗？地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
@@ -227,34 +241,6 @@
       "category": "trend"
     },
     {
-      "source": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-      "hook": "你知道吗？刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
-    },
-    {
       "source": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
       "hook": "你知道吗？终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
@@ -277,6 +263,34 @@
       ],
       "keyPoints": [
         "核心：终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "trend"
+    },
+    {
+      "source": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+      "hook": "你知道吗？vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
