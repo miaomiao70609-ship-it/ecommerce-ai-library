@@ -1,8 +1,29 @@
 // 电商+AI 内容库 · 每日动态 Feed（自动生成，勿手改）
-// 生成时间: 2026-12-24 02:52 (Asia/Shanghai)
+// 生成时间: 2026-12-24 13:38 (Asia/Shanghai)
 window.DAILY_FEED = {
-  "lastUpdate": "2026-12-24 02:52",
+  "lastUpdate": "2026-12-24 13:38",
   "hotTopics": [
+    {
+      "title": "大学教授收废品，年入370亿",
+      "desc": "今日热点：大学教授收废品，年入370亿",
+      "tag": "商家",
+      "time": "今日",
+      "source": "https://www.huxiu.com/article/4916394.html?f=rss"
+    },
+    {
+      "title": "换电池4万、卖车8千，初代新能源车主迎来“斩杀线”",
+      "desc": "今日热点：换电池4万、卖车8千，初代新能源车主迎来“斩杀线”",
+      "tag": "商家",
+      "time": "今日",
+      "source": "https://www.huxiu.com/article/4916460.html?f=rss"
+    },
+    {
+      "title": "我的奶奶被AI夺走了",
+      "desc": "今日热点：我的奶奶被AI夺走了",
+      "tag": "直播",
+      "time": "今日",
+      "source": "https://www.huxiu.com/article/4916532.html?f=rss"
+    },
     {
       "title": "“幸福者退让”是个伪概念",
       "desc": "今日热点：“幸福者退让”是个伪概念",
@@ -11,145 +32,124 @@ window.DAILY_FEED = {
       "source": "https://www.huxiu.com/article/4916368.html?f=rss"
     },
     {
-      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
-      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
-      "tag": "综合",
+      "title": "20元租一天LV，年轻人想换个“大结果”",
+      "desc": "今日热点：20元租一天LV，年轻人想换个“大结果”",
+      "tag": "电商",
       "time": "今日",
-      "source": "https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
-      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1703844?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "使用 Claude 的最好方法就是卸载 Claude",
-      "desc": "今日热点：使用 Claude 的最好方法就是卸载 Claude",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1703684?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "title": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
-      "desc": "今日热点：定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
-      "tag": "综合",
-      "time": "今日",
-      "source": "https://www.ifanr.com/1703809?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.huxiu.com/article/4916358.html?f=rss"
     }
   ],
   "aiTools": [
     {
-      "title": "从商汤到百川，都在喊医疗世界模型，离我们还有多远？",
-      "desc": "今日热点：从商汤到百川，都在喊医疗世界模型，离我们还有多远？",
+      "title": "具身智能进厂算总账：真机数据为什么不能只按小时买？",
+      "desc": "今日热点：具身智能进厂算总账：真机数据为什么不能只按小时买？",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916366.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916514.html?f=rss"
     },
     {
-      "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
-      "desc": "今日热点：早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+      "title": "从“一人公司”到“睡大觉”，2026年的AI 大模型到底改变了什么？",
+      "desc": "今日热点：从“一人公司”到“睡大觉”，2026年的AI 大模型到底改变了什么？",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.huxiu.com/article/4916511.html?f=rss"
     },
     {
-      "title": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
-      "desc": "今日热点：早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
+      "title": "孙正义谈具身智能：2040年规模将超20万亿美元，中美将是互相独立的市场",
+      "desc": "今日热点：孙正义谈具身智能：2040年规模将超20万亿美元，中美将是互相独立的市场",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.huxiu.com/article/4916466.html?f=rss"
     },
     {
-      "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
-      "desc": "今日热点：刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+      "title": "Claude Code之父：人类想点子的速度赶不上AI了",
+      "desc": "今日热点：Claude Code之父：人类想点子的速度赶不上AI了",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.huxiu.com/article/4916533.html?f=rss"
     },
     {
-      "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
-      "desc": "今日热点：AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+      "title": "AI 创业，为什么比过去更需要resilience",
+      "desc": "今日热点：AI 创业，为什么比过去更需要resilience",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.huxiu.com/article/4916417.html?f=rss"
     }
   ],
   "insights": [
     {
-      "title": "中国人该住什么样的房子？",
-      "desc": "今日热点：中国人该住什么样的房子？",
+      "title": "生逢其时：谁是AI革命的黄金一代？",
+      "desc": "今日热点：生逢其时：谁是AI革命的黄金一代？",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916372.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916469.html?f=rss"
     },
     {
-      "title": "美国上一次用出口管制保护高科技产业，发生了什么？",
-      "desc": "今日热点：美国上一次用出口管制保护高科技产业，发生了什么？",
+      "title": "美以伊战争及其对国际能源市场和世界经济的冲击",
+      "desc": "今日热点：美以伊战争及其对国际能源市场和世界经济的冲击",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916369.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916478.html?f=rss"
     },
     {
-      "title": "养老服务业的“鲍莫尔病”：为什么它很难长成高利润巨头",
-      "desc": "今日热点：养老服务业的“鲍莫尔病”：为什么它很难长成高利润巨头",
+      "title": "达里奥的阳谋和他的游说网络",
+      "desc": "今日热点：达里奥的阳谋和他的游说网络",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916367.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916386.html?f=rss"
     },
     {
-      "title": "渲染器、模拟器、规划器：世界模型的三条路线，别混为一谈",
-      "desc": "今日热点：渲染器、模拟器、规划器：世界模型的三条路线，别混为一谈",
+      "title": "固态电池，永远的下一代？",
+      "desc": "今日热点：固态电池，永远的下一代？",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916379.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916385.html?f=rss"
     },
     {
-      "title": "OATLY出售大中华区业务：本土管理团队接盘，品牌转为长期授权",
-      "desc": "今日热点：OATLY出售大中华区业务：本土管理团队接盘，品牌转为长期授权",
-      "tag": "市场",
+      "title": "“你写的文AI味太重了”",
+      "desc": "今日热点：“你写的文AI味太重了”",
+      "tag": "数据",
       "time": "今日",
-      "source": "https://www.tmtpost.com/8250878.html"
+      "source": "https://www.huxiu.com/article/4916331.html?f=rss"
     }
   ],
   "topicIdeas": [
     {
-      "title": "OATLY出售大中华区业务：本土管理团队接盘，品牌转为长期授权",
-      "desc": "今日热点：OATLY出售大中华区业务：本土管理团队接盘，品牌转为长期授权",
-      "tag": "市场",
-      "type": "topic",
-      "category": "trend",
-      "time": "今日推荐"
-    },
-    {
-      "title": "“幸福者退让”是个伪概念",
-      "desc": "今日热点：“幸福者退让”是个伪概念",
+      "title": "土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据",
+      "desc": "今日热点：土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据",
       "tag": "商家",
       "type": "topic",
-      "category": "trend",
+      "category": "photo",
       "time": "今日推荐"
     },
     {
-      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
-      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
-      "tag": "综合",
+      "title": "篮球少女雪原直播",
+      "desc": "今日热点：篮球少女雪原直播",
+      "tag": "直播",
+      "type": "topic",
+      "category": "live",
+      "time": "今日推荐"
+    },
+    {
+      "title": "战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意",
+      "desc": "今日热点：战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意",
+      "tag": "数据",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
-      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
-      "tag": "综合",
+      "title": "宽基ETF，爆量力度罕见",
+      "desc": "今日热点：宽基ETF，爆量力度罕见",
+      "tag": "数据",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "使用 Claude 的最好方法就是卸载 Claude",
-      "desc": "今日热点：使用 Claude 的最好方法就是卸载 Claude",
-      "tag": "综合",
+      "title": "京东｜不谈钱先谈人，追觅这份声明赢在哪",
+      "desc": "今日热点：京东｜不谈钱先谈人，追觅这份声明赢在哪",
+      "tag": "用户",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
@@ -157,23 +157,51 @@ window.DAILY_FEED = {
   ],
   "competitorNews": [
     {
-      "title": "追觅缺的不是反思，是把存货变成现金",
-      "desc": "今日热点：追觅缺的不是反思，是把存货变成现金",
+      "title": "已经放弃这部年度爆款综艺了",
+      "desc": "今日热点：已经放弃这部年度爆款综艺了",
+      "tag": "主播",
+      "time": "今日",
+      "source": "https://www.huxiu.com/article/4916524.html?f=rss"
+    },
+    {
+      "title": "“放弃独立IPO”传闻背后：云鲸还在低谷里",
+      "desc": "今日热点：“放弃独立IPO”传闻背后：云鲸还在低谷里",
       "tag": "上市",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916365.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916488.html?f=rss"
+    },
+    {
+      "title": "价值观相近的人总会相遇",
+      "desc": "今日热点：价值观相近的人总会相遇",
+      "tag": "收购",
+      "time": "今日",
+      "source": "https://www.huxiu.com/article/4916384.html?f=rss"
+    },
+    {
+      "title": "同一家机器人公司，为什么同时值85亿和130亿？",
+      "desc": "今日热点：同一家机器人公司，为什么同时值85亿和130亿？",
+      "tag": "上市",
+      "time": "今日",
+      "source": "https://www.huxiu.com/article/4916492.html?f=rss"
+    },
+    {
+      "title": "手握13.3亿美元BD大单，一家ADC新药企业将被春雨收购",
+      "desc": "今日热点：手握13.3亿美元BD大单，一家ADC新药企业将被春雨收购",
+      "tag": "财报",
+      "time": "今日",
+      "source": "https://www.huxiu.com/article/4916392.html?f=rss"
     }
   ],
   "contentMaterials": [
     {
-      "source": "OATLY出售大中华区业务：本土管理团队接盘，品牌转为长期授权",
-      "hook": "你知道吗？OATLY出售大中华区业务：本土管理团队接盘，品牌转为长期授权，背后藏着电商人必须看懂的信号。",
+      "source": "土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据",
+      "hook": "你知道吗？土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊OATLY出售大中华区业务：本土管理团队接盘，品牌转为长期授权，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -187,21 +215,77 @@ window.DAILY_FEED = {
         }
       ],
       "keyPoints": [
-        "核心：OATLY出售大中华区业务：本土管理团队接盘，品牌转为长期授权",
+        "核心：土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "photo"
+    },
+    {
+      "source": "篮球少女雪原直播",
+      "hook": "你知道吗？篮球少女雪原直播，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊篮球少女雪原直播，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：篮球少女雪原直播",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "live"
+    },
+    {
+      "source": "战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意",
+      "hook": "你知道吗？战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
       "category": "trend"
     },
     {
-      "source": "“幸福者退让”是个伪概念",
-      "hook": "你知道吗？“幸福者退让”是个伪概念，背后藏着电商人必须看懂的信号。",
+      "source": "宽基ETF，爆量力度罕见",
+      "hook": "你知道吗？宽基ETF，爆量力度罕见，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊“幸福者退让”是个伪概念，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊宽基ETF，爆量力度罕见，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -215,21 +299,21 @@ window.DAILY_FEED = {
         }
       ],
       "keyPoints": [
-        "核心：“幸福者退让”是个伪概念",
+        "核心：宽基ETF，爆量力度罕见",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
       "category": "trend"
     },
     {
-      "source": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
-      "hook": "你知道吗？揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能，背后藏着电商人必须看懂的信号。",
+      "source": "京东｜不谈钱先谈人，追觅这份声明赢在哪",
+      "hook": "你知道吗？京东｜不谈钱先谈人，追觅这份声明赢在哪，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊京东｜不谈钱先谈人，追觅这份声明赢在哪，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -243,63 +327,7 @@ window.DAILY_FEED = {
         }
       ],
       "keyPoints": [
-        "核心：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
-    },
-    {
-      "source": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
-      "hook": "你知道吗？揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
-    },
-    {
-      "source": "使用 Claude 的最好方法就是卸载 Claude",
-      "hook": "你知道吗？使用 Claude 的最好方法就是卸载 Claude，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊使用 Claude 的最好方法就是卸载 Claude，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：使用 Claude 的最好方法就是卸载 Claude",
+        "核心：京东｜不谈钱先谈人，追觅这份声明赢在哪",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
