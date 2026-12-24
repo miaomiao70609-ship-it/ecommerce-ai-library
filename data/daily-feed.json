@@ -1,153 +1,146 @@
 {
-  "lastUpdate": "2026-12-24 13:38",
+  "lastUpdate": "2026-12-25 02:32",
   "hotTopics": [
     {
-      "title": "大学教授收废品，年入370亿",
-      "desc": "今日热点：大学教授收废品，年入370亿",
-      "tag": "商家",
+      "title": "人形机器人进厂，自动化设备榜前十有五家工控企业",
+      "desc": "今日热点：人形机器人进厂，自动化设备榜前十有五家工控企业",
+      "tag": "综合",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916394.html?f=rss"
+      "source": "https://www.tmtpost.com/8252522.html"
     },
     {
-      "title": "换电池4万、卖车8千，初代新能源车主迎来“斩杀线”",
-      "desc": "今日热点：换电池4万、卖车8千，初代新能源车主迎来“斩杀线”",
-      "tag": "商家",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+      "tag": "综合",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916460.html?f=rss"
+      "source": "https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "我的奶奶被AI夺走了",
-      "desc": "今日热点：我的奶奶被AI夺走了",
-      "tag": "直播",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "tag": "综合",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916532.html?f=rss"
+      "source": "https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "“幸福者退让”是个伪概念",
-      "desc": "今日热点：“幸福者退让”是个伪概念",
-      "tag": "商家",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
+      "tag": "综合",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916368.html?f=rss"
+      "source": "https://www.ifanr.com/1703844?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "20元租一天LV，年轻人想换个“大结果”",
-      "desc": "今日热点：20元租一天LV，年轻人想换个“大结果”",
-      "tag": "电商",
+      "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "desc": "今日热点：在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "tag": "综合",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916358.html?f=rss"
+      "source": "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
     {
-      "title": "具身智能进厂算总账：真机数据为什么不能只按小时买？",
-      "desc": "今日热点：具身智能进厂算总账：真机数据为什么不能只按小时买？",
+      "title": "7.47亿AI 相关投入落地，绑定Kimi、DeepSeek 的汤臣倍健能否改写增长逻辑？",
+      "desc": "今日热点：7.47亿AI 相关投入落地，绑定Kimi、DeepSeek 的汤臣倍健能否改写增长逻辑？",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916514.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916765.html?f=rss"
     },
     {
-      "title": "从“一人公司”到“睡大觉”，2026年的AI 大模型到底改变了什么？",
-      "desc": "今日热点：从“一人公司”到“睡大觉”，2026年的AI 大模型到底改变了什么？",
+      "title": "假如我有个给马斯克做零件的朋友",
+      "desc": "今日热点：假如我有个给马斯克做零件的朋友",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916511.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916762.html?f=rss"
     },
     {
-      "title": "孙正义谈具身智能：2040年规模将超20万亿美元，中美将是互相独立的市场",
-      "desc": "今日热点：孙正义谈具身智能：2040年规模将超20万亿美元，中美将是互相独立的市场",
+      "title": "过个圣诞节，没什么大不了",
+      "desc": "今日热点：过个圣诞节，没什么大不了",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916466.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916755.html?f=rss"
     },
     {
-      "title": "Claude Code之父：人类想点子的速度赶不上AI了",
-      "desc": "今日热点：Claude Code之父：人类想点子的速度赶不上AI了",
+      "title": "China's E-commerce Giant JD.com's Bailout for Dreame",
+      "desc": "今日热点：China's E-commerce Giant JD.com's Bailout for Dreame",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916533.html?f=rss"
+      "source": "https://www.tmtpost.com/8252506.html"
     },
     {
-      "title": "AI 创业，为什么比过去更需要resilience",
-      "desc": "今日热点：AI 创业，为什么比过去更需要resilience",
+      "title": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
+      "desc": "今日热点：早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916417.html?f=rss"
+      "source": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "insights": [
     {
-      "title": "生逢其时：谁是AI革命的黄金一代？",
-      "desc": "今日热点：生逢其时：谁是AI革命的黄金一代？",
+      "title": "AI时代，英语的霸权比互联网时代更强了？",
+      "desc": "今日热点：AI时代，英语的霸权比互联网时代更强了？",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916469.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916760.html?f=rss"
     },
     {
-      "title": "美以伊战争及其对国际能源市场和世界经济的冲击",
-      "desc": "今日热点：美以伊战争及其对国际能源市场和世界经济的冲击",
-      "tag": "数据",
+      "title": "一个月，20场秀，美国娱乐产业究竟在卖什么？",
+      "desc": "今日热点：一个月，20场秀，美国娱乐产业究竟在卖什么？",
+      "tag": "用户",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916478.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916757.html?f=rss"
     },
     {
-      "title": "达里奥的阳谋和他的游说网络",
-      "desc": "今日热点：达里奥的阳谋和他的游说网络",
+      "title": "留给车企独占维修数据的时间不多了",
+      "desc": "今日热点：留给车企独占维修数据的时间不多了",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916386.html?f=rss"
+      "source": "https://www.huxiu.com/article/4916756.html?f=rss"
     },
     {
-      "title": "固态电池，永远的下一代？",
-      "desc": "今日热点：固态电池，永远的下一代？",
-      "tag": "数据",
+      "title": "新思考电机：多条产线利用率偏低，深度绑定欧菲光，业务独立性存疑",
+      "desc": "今日热点：新思考电机：多条产线利用率偏低，深度绑定欧菲光，业务独立性存疑",
+      "tag": "报告",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916385.html?f=rss"
-    },
-    {
-      "title": "“你写的文AI味太重了”",
-      "desc": "今日热点：“你写的文AI味太重了”",
-      "tag": "数据",
-      "time": "今日",
-      "source": "https://www.huxiu.com/article/4916331.html?f=rss"
+      "source": "https://www.tmtpost.com/8249960.html"
     }
   ],
   "topicIdeas": [
     {
-      "title": "土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据",
-      "desc": "今日热点：土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据",
-      "tag": "商家",
-      "type": "topic",
-      "category": "photo",
-      "time": "今日推荐"
-    },
-    {
-      "title": "篮球少女雪原直播",
-      "desc": "今日热点：篮球少女雪原直播",
-      "tag": "直播",
-      "type": "topic",
-      "category": "live",
-      "time": "今日推荐"
-    },
-    {
-      "title": "战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意",
-      "desc": "今日热点：战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意",
-      "tag": "数据",
+      "title": "人形机器人进厂，自动化设备榜前十有五家工控企业",
+      "desc": "今日热点：人形机器人进厂，自动化设备榜前十有五家工控企业",
+      "tag": "综合",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "宽基ETF，爆量力度罕见",
-      "desc": "今日热点：宽基ETF，爆量力度罕见",
-      "tag": "数据",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+      "tag": "综合",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "京东｜不谈钱先谈人，追觅这份声明赢在哪",
-      "desc": "今日热点：京东｜不谈钱先谈人，追觅这份声明赢在哪",
-      "tag": "用户",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "tag": "综合",
+      "type": "topic",
+      "category": "trend",
+      "time": "今日推荐"
+    },
+    {
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
+      "tag": "综合",
+      "type": "topic",
+      "category": "trend",
+      "time": "今日推荐"
+    },
+    {
+      "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "desc": "今日热点：在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "tag": "综合",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
@@ -155,51 +148,30 @@
   ],
   "competitorNews": [
     {
-      "title": "已经放弃这部年度爆款综艺了",
-      "desc": "今日热点：已经放弃这部年度爆款综艺了",
-      "tag": "主播",
+      "title": "CES首发之后，中国品牌绕不开的五个问题 ｜ 钛媒体 CES 2027",
+      "desc": "今日热点：CES首发之后，中国品牌绕不开的五个问题 ｜ 钛媒体 CES 2027",
+      "tag": "品牌",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916524.html?f=rss"
+      "source": "https://www.tmtpost.com/8252359.html"
     },
     {
-      "title": "“放弃独立IPO”传闻背后：云鲸还在低谷里",
-      "desc": "今日热点：“放弃独立IPO”传闻背后：云鲸还在低谷里",
-      "tag": "上市",
+      "title": "独家｜阿里“Happy系列”再补音乐拼图，HappyShrimp即将上线2.0版本",
+      "desc": "今日热点：独家｜阿里“Happy系列”再补音乐拼图，HappyShrimp即将上线2.0版本",
+      "tag": "阿里",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916488.html?f=rss"
-    },
-    {
-      "title": "价值观相近的人总会相遇",
-      "desc": "今日热点：价值观相近的人总会相遇",
-      "tag": "收购",
-      "time": "今日",
-      "source": "https://www.huxiu.com/article/4916384.html?f=rss"
-    },
-    {
-      "title": "同一家机器人公司，为什么同时值85亿和130亿？",
-      "desc": "今日热点：同一家机器人公司，为什么同时值85亿和130亿？",
-      "tag": "上市",
-      "time": "今日",
-      "source": "https://www.huxiu.com/article/4916492.html?f=rss"
-    },
-    {
-      "title": "手握13.3亿美元BD大单，一家ADC新药企业将被春雨收购",
-      "desc": "今日热点：手握13.3亿美元BD大单，一家ADC新药企业将被春雨收购",
-      "tag": "财报",
-      "time": "今日",
-      "source": "https://www.huxiu.com/article/4916392.html?f=rss"
+      "source": "https://www.tmtpost.com/8252471.html"
     }
   ],
   "contentMaterials": [
     {
-      "source": "土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据",
-      "hook": "你知道吗？土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据，背后藏着电商人必须看懂的信号。",
+      "source": "人形机器人进厂，自动化设备榜前十有五家工控企业",
+      "hook": "你知道吗？人形机器人进厂，自动化设备榜前十有五家工控企业，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊人形机器人进厂，自动化设备榜前十有五家工控企业，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -213,77 +185,21 @@
         }
       ],
       "keyPoints": [
-        "核心：土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "photo"
-    },
-    {
-      "source": "篮球少女雪原直播",
-      "hook": "你知道吗？篮球少女雪原直播，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊篮球少女雪原直播，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：篮球少女雪原直播",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "live"
-    },
-    {
-      "source": "战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意",
-      "hook": "你知道吗？战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：战魔田默｜从帮别人卖货到让别人帮自己卖货，东方甄选换了一门生意",
+        "核心：人形机器人进厂，自动化设备榜前十有五家工控企业",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
       "category": "trend"
     },
     {
-      "source": "宽基ETF，爆量力度罕见",
-      "hook": "你知道吗？宽基ETF，爆量力度罕见，背后藏着电商人必须看懂的信号。",
+      "source": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+      "hook": "你知道吗？揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊宽基ETF，爆量力度罕见，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -297,21 +213,21 @@
         }
       ],
       "keyPoints": [
-        "核心：宽基ETF，爆量力度罕见",
+        "核心：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
       "category": "trend"
     },
     {
-      "source": "京东｜不谈钱先谈人，追觅这份声明赢在哪",
-      "hook": "你知道吗？京东｜不谈钱先谈人，追觅这份声明赢在哪，背后藏着电商人必须看懂的信号。",
+      "source": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "hook": "你知道吗？揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊京东｜不谈钱先谈人，追觅这份声明赢在哪，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -325,7 +241,63 @@
         }
       ],
       "keyPoints": [
-        "核心：京东｜不谈钱先谈人，追觅这份声明赢在哪",
+        "核心：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "trend"
+    },
+    {
+      "source": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
+      "hook": "你知道吗？揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "trend"
+    },
+    {
+      "source": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "hook": "你知道吗？在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
