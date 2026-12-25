@@ -1,207 +1,186 @@
 // 电商+AI 内容库 · 每日动态 Feed（自动生成，勿手改）
-// 生成时间: 2026-12-25 13:26 (Asia/Shanghai)
+// 生成时间: 2026-12-26 02:34 (Asia/Shanghai)
 window.DAILY_FEED = {
-  "lastUpdate": "2026-12-25 13:26",
+  "lastUpdate": "2026-12-26 02:34",
   "hotTopics": [
     {
-      "title": "燕郊等来了地铁，楼市还在等买家",
-      "desc": "今日热点：燕郊等来了地铁，楼市还在等买家",
-      "tag": "直播",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
+      "tag": "综合",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916898.html?f=rss"
+      "source": "https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "沃尔玛把要把山姆招式带进社区",
-      "desc": "今日热点：沃尔玛把要把山姆招式带进社区",
-      "tag": "电商",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+      "tag": "综合",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916808.html?f=rss"
+      "source": "https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "京东纾困追觅背后",
-      "desc": "今日热点：京东纾困追觅背后",
-      "tag": "618",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "tag": "综合",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916879.html?f=rss"
+      "source": "https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "中国办公Agent的数字戏法",
-      "desc": "今日热点：中国办公Agent的数字戏法",
-      "tag": "双11",
+      "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "desc": "今日热点：在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "tag": "综合",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916787.html?f=rss"
+      "source": "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "马斯克赢了一场赌局",
-      "desc": "今日热点：马斯克赢了一场赌局",
-      "tag": "平台",
+      "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
+      "desc": "今日热点：大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
+      "tag": "综合",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916777.html?f=rss"
+      "source": "https://www.ifanr.com/1704326?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
     {
-      "title": "Seedance到了最危险的时刻",
-      "desc": "今日热点：Seedance到了最危险的时刻",
+      "title": "从土地兼并到智力兼并，普通人靠什么翻身？",
+      "desc": "今日热点：从土地兼并到智力兼并，普通人靠什么翻身？",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916645.html?f=rss"
+      "source": "https://www.huxiu.com/article/4917127.html?f=rss"
     },
     {
-      "title": "中国需要什么样的Personal Agent？",
-      "desc": "今日热点：中国需要什么样的Personal Agent？",
+      "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+      "desc": "今日热点：Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916778.html?f=rss"
+      "source": "https://www.tmtpost.com/8253796.html"
     },
     {
-      "title": "“贷款上班”的年轻人，困在“管培”里",
-      "desc": "今日热点：“贷款上班”的年轻人，困在“管培”里",
+      "title": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
+      "desc": "今日热点：早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916411.html?f=rss"
+      "source": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "聊聊大睡理论，和那些终将过时的创造。",
-      "desc": "今日热点：聊聊大睡理论，和那些终将过时的创造。",
+      "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+      "desc": "今日热点：早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916791.html?f=rss"
+      "source": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "吴永辉离职，字节会迎来一场谷歌式逆袭吗？",
-      "desc": "今日热点：吴永辉离职，字节会迎来一场谷歌式逆袭吗？",
+      "title": "SK海力士掏出100亿美元，连基金名都还没公布",
+      "desc": "今日热点：SK海力士掏出100亿美元，连基金名都还没公布",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916836.html?f=rss"
+      "source": "https://www.tmtpost.com/8253269.html"
     }
   ],
   "insights": [
     {
-      "title": "黄生教授：中国资本市场已入存量时代，“我最期待并购重组，而不是IPO”",
-      "desc": "今日热点：黄生教授：中国资本市场已入存量时代，“我最期待并购重组，而不是IPO”",
+      "title": "终于把奔驰宝马们熬便宜了",
+      "desc": "今日热点：终于把奔驰宝马们熬便宜了",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916887.html?f=rss"
+      "source": "https://www.huxiu.com/article/4917128.html?f=rss"
     },
     {
-      "title": "那个投出泡泡玛特和沪上阿姨的卫哲，玩硬的了",
-      "desc": "今日热点：那个投出泡泡玛特和沪上阿姨的卫哲，玩硬的了",
+      "title": "上海最大的贸易伙伴，换人了",
+      "desc": "今日热点：上海最大的贸易伙伴，换人了",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4912267.html?f=rss"
+      "source": "https://www.huxiu.com/article/4917131.html?f=rss"
     },
     {
-      "title": "人工智能时代的企业家精神与产业创新",
-      "desc": "今日热点：人工智能时代的企业家精神与产业创新",
+      "title": "A厂“焚书”记",
+      "desc": "今日热点：A厂“焚书”记",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916776.html?f=rss"
+      "source": "https://www.huxiu.com/article/4917130.html?f=rss"
     },
     {
-      "title": "为诈骗集团服务了九年，这家公司如今成了AI巨头的数据合作伙伴",
-      "desc": "今日热点：为诈骗集团服务了九年，这家公司如今成了AI巨头的数据合作伙伴",
-      "tag": "数据",
+      "title": "什么样的辅助驾驶，才值得付费？",
+      "desc": "今日热点：什么样的辅助驾驶，才值得付费？",
+      "tag": "用户",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916550.html?f=rss"
+      "source": "https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "为什么人们一边呼吁保护版权，一边又在悼念一座“盗版”图书馆？",
-      "desc": "今日热点：为什么人们一边呼吁保护版权，一边又在悼念一座“盗版”图书馆？",
+      "title": "罗振宇走进数据中心：中国辅助驾驶的下一轮竞争，拼的是看不见的底座",
+      "desc": "今日热点：罗振宇走进数据中心：中国辅助驾驶的下一轮竞争，拼的是看不见的底座",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916780.html?f=rss"
+      "source": "https://www.tmtpost.com/8252894.html"
     }
   ],
   "topicIdeas": [
     {
-      "title": "当AI短剧与蒲松龄相遇",
-      "desc": "今日热点：当AI短剧与蒲松龄相遇",
-      "tag": "数据",
-      "type": "topic",
-      "category": "photo",
-      "time": "今日推荐"
-    },
-    {
-      "title": "京东纾困追觅背后",
-      "desc": "今日热点：京东纾困追觅背后",
-      "tag": "618",
-      "type": "topic",
-      "category": "trend",
-      "time": "今日推荐"
-    },
-    {
-      "title": "拉面说“疑似倒闭”",
-      "desc": "今日热点：拉面说“疑似倒闭”",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
       "tag": "综合",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？",
-      "desc": "今日热点：战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？",
-      "tag": "数据",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+      "tag": "综合",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "爆火的卡车直播镜头之外，她们在6平米内憋尿、哺乳",
-      "desc": "今日热点：爆火的卡车直播镜头之外，她们在6平米内憋尿、哺乳",
-      "tag": "数据",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "desc": "今日热点：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "tag": "综合",
       "type": "topic",
-      "category": "live",
+      "category": "trend",
+      "time": "今日推荐"
+    },
+    {
+      "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "desc": "今日热点：在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "tag": "综合",
+      "type": "topic",
+      "category": "trend",
+      "time": "今日推荐"
+    },
+    {
+      "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
+      "desc": "今日热点：大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
+      "tag": "综合",
+      "type": "topic",
+      "category": "trend",
       "time": "今日推荐"
     }
   ],
   "competitorNews": [
     {
-      "title": "“最佳复出”的郑钦文，颠覆了今年被鼓吹的“强女”人设",
-      "desc": "今日热点：“最佳复出”的郑钦文，颠覆了今年被鼓吹的“强女”人设",
-      "tag": "小红书",
+      "title": "世界第一大港，开始用飞机运汽车了？",
+      "desc": "今日热点：世界第一大港，开始用飞机运汽车了？",
+      "tag": "财报",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916807.html?f=rss"
+      "source": "https://www.huxiu.com/article/4917129.html?f=rss"
     },
     {
-      "title": "跟（可能是）中国最懂组织的人聊组织与管理",
-      "desc": "今日热点：跟（可能是）中国最懂组织的人聊组织与管理",
+      "title": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”",
+      "desc": "今日热点：扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”",
       "tag": "上市",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4916892.html?f=rss"
-    },
-    {
-      "title": "12板大妖股，卷土重来",
-      "desc": "今日热点：12板大妖股，卷土重来",
-      "tag": "上市",
-      "time": "今日",
-      "source": "https://www.huxiu.com/article/4916857.html?f=rss"
-    },
-    {
-      "title": "元戎启行持续缩减人员，深圳总部约50人受到影响",
-      "desc": "今日热点：元戎启行持续缩减人员，深圳总部约50人受到影响",
-      "tag": "上市",
-      "time": "今日",
-      "source": "https://www.huxiu.com/article/4916824.html?f=rss"
-    },
-    {
-      "title": "中国消费，正在重估合肥",
-      "desc": "今日热点：中国消费，正在重估合肥",
-      "tag": "品牌",
-      "time": "今日",
-      "source": "https://www.tmtpost.com/8252298.html"
+      "source": "https://www.tmtpost.com/8253575.html"
     }
   ],
   "contentMaterials": [
     {
-      "source": "当AI短剧与蒲松龄相遇",
-      "hook": "你知道吗？当AI短剧与蒲松龄相遇，背后藏着电商人必须看懂的信号。",
+      "source": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
+      "hook": "你知道吗？揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊当AI短剧与蒲松龄相遇，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -215,49 +194,21 @@ window.DAILY_FEED = {
         }
       ],
       "keyPoints": [
-        "核心：当AI短剧与蒲松龄相遇",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "photo"
-    },
-    {
-      "source": "京东纾困追觅背后",
-      "hook": "你知道吗？京东纾困追觅背后，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊京东纾困追觅背后，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：京东纾困追觅背后",
+        "核心：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
       "category": "trend"
     },
     {
-      "source": "拉面说“疑似倒闭”",
-      "hook": "你知道吗？拉面说“疑似倒闭”，背后藏着电商人必须看懂的信号。",
+      "source": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+      "hook": "你知道吗？揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊拉面说“疑似倒闭”，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -271,21 +222,21 @@ window.DAILY_FEED = {
         }
       ],
       "keyPoints": [
-        "核心：拉面说“疑似倒闭”",
+        "核心：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
       "category": "trend"
     },
     {
-      "source": "战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？",
-      "hook": "你知道吗？战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？，背后藏着电商人必须看懂的信号。",
+      "source": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "hook": "你知道吗？揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -299,21 +250,21 @@ window.DAILY_FEED = {
         }
       ],
       "keyPoints": [
-        "核心：战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？",
+        "核心：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
       "category": "trend"
     },
     {
-      "source": "爆火的卡车直播镜头之外，她们在6平米内憋尿、哺乳",
-      "hook": "你知道吗？爆火的卡车直播镜头之外，她们在6平米内憋尿、哺乳，背后藏着电商人必须看懂的信号。",
+      "source": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "hook": "你知道吗？在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊爆火的卡车直播镜头之外，她们在6平米内憋尿、哺乳，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -327,11 +278,39 @@ window.DAILY_FEED = {
         }
       ],
       "keyPoints": [
-        "核心：爆火的卡车直播镜头之外，她们在6平米内憋尿、哺乳",
+        "核心：在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "live"
+      "category": "trend"
+    },
+    {
+      "source": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
+      "hook": "你知道吗？大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "trend"
     }
   ],
   "llmStatus": {
