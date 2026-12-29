@@ -1,19 +1,12 @@
 {
-  "lastUpdate": "2026-12-29 14:41",
+  "lastUpdate": "2026-12-30 03:48",
   "hotTopics": [
     {
-      "title": "2026年，消费者的钱都花到哪里去了？",
-      "desc": "今日热点：2026年，消费者的钱都花到哪里去了？",
-      "tag": "618",
+      "title": "2027年国补最全解读：买手机的抓紧，买车的再等等",
+      "desc": "今日热点：2027年国补最全解读：买手机的抓紧，买车的再等等",
+      "tag": "电商",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917918.html?f=rss"
-    },
-    {
-      "title": "总量调控之下：上海出租车新规为什么涉嫌行政垄断？",
-      "desc": "今日热点：总量调控之下：上海出租车新规为什么涉嫌行政垄断？",
-      "tag": "平台",
-      "time": "今日",
-      "source": "https://www.huxiu.com/article/4917846.html?f=rss"
+      "source": "https://www.huxiu.com/article/4918224.html?f=rss"
     },
     {
       "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
@@ -23,123 +16,122 @@
       "source": "https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
-      "desc": "今日热点：在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "title": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
+      "desc": "今日热点：史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
       "tag": "综合",
       "time": "今日",
-      "source": "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.ifanr.com/1705099?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢",
-      "desc": "今日热点：2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢",
+      "title": "鸿蒙的第一个 1 亿，属于谁？",
+      "desc": "今日热点：鸿蒙的第一个 1 亿，属于谁？",
       "tag": "综合",
       "time": "今日",
-      "source": "https://www.ifanr.com/1704472?utm_source=rss&utm_medium=rss&utm_campaign"
+      "source": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "title": "100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R",
+      "desc": "今日热点：100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R",
+      "tag": "综合",
+      "time": "今日",
+      "source": "https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "aiTools": [
     {
-      "title": "看DAO2027",
-      "desc": "今日热点：看DAO2027",
+      "title": "Anthropic作恶史",
+      "desc": "今日热点：Anthropic作恶史",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4918000.html?f=rss"
+      "source": "https://www.huxiu.com/article/4918225.html?f=rss"
     },
     {
-      "title": "2027：AI十倍加速",
-      "desc": "今日热点：2027：AI十倍加速",
+      "title": "虚拟细胞：它正在重走合成生物学的老路",
+      "desc": "今日热点：虚拟细胞：它正在重走合成生物学的老路",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917983.html?f=rss"
+      "source": "https://www.huxiu.com/article/4918231.html?f=rss"
     },
     {
-      "title": "这一年，AI办公里的钱、人和时间",
-      "desc": "今日热点：这一年，AI办公里的钱、人和时间",
+      "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+      "desc": "今日热点：早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917977.html?f=rss"
+      "source": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "Anthropic 出1亿美金做湿实验验证，AI 制药到底卡在哪",
-      "desc": "今日热点：Anthropic 出1亿美金做湿实验验证，AI 制药到底卡在哪",
+      "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "desc": "今日热点：早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917863.html?f=rss"
+      "source": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "title": "一场所有人都认为自己赢了的选举",
-      "desc": "今日热点：一场所有人都认为自己赢了的选举",
+      "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+      "desc": "今日热点：早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
       "tag": "AI",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917996.html?f=rss"
+      "source": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "insights": [
     {
-      "title": "哈佛大学Pol Antràs：美国加征关税后，中国商品转销会怎样影响其他市场？",
-      "desc": "今日热点：哈佛大学Pol Antràs：美国加征关税后，中国商品转销会怎样影响其他市场？",
+      "title": "新加坡是如何一轮又一轮淘汰低端产业的？",
+      "desc": "今日热点：新加坡是如何一轮又一轮淘汰低端产业的？",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917873.html?f=rss"
+      "source": "https://www.huxiu.com/article/4918222.html?f=rss"
     },
     {
-      "title": "28省份最新陪读政策盘点：一年最高2万元，直接补给陪读家庭",
-      "desc": "今日热点：28省份最新陪读政策盘点：一年最高2万元，直接补给陪读家庭",
+      "title": "Anthropic 的道歉，难平Claude“偷窥”的争议",
+      "desc": "今日热点：Anthropic 的道歉，难平Claude“偷窥”的争议",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917872.html?f=rss"
+      "source": "https://www.huxiu.com/article/4918229.html?f=rss"
     },
     {
-      "title": "超越导师制度：组织如何配置社会化支持",
-      "desc": "今日热点：超越导师制度：组织如何配置社会化支持",
-      "tag": "报告",
+      "title": "语言系统越独特，人格魅力越强大",
+      "desc": "今日热点：语言系统越独特，人格魅力越强大",
+      "tag": "研究",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917844.html?f=rss"
+      "source": "https://www.huxiu.com/article/4918221.html?f=rss"
     },
     {
-      "title": "还不卸载Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
-      "desc": "今日热点：还不卸载Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+      "title": "当物业开始“炒”业主：天津撤场潮背后的存量房残酷物语",
+      "desc": "今日热点：当物业开始“炒”业主：天津撤场潮背后的存量房残酷物语",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917985.html?f=rss"
+      "source": "https://www.huxiu.com/article/4918226.html?f=rss"
     },
     {
-      "title": "企业并不需要Agent，这不可思议，但现实如此",
-      "desc": "今日热点：企业并不需要Agent，这不可思议，但现实如此",
+      "title": "废塑料变蛋白：最先买单的可能不是人，是猪",
+      "desc": "今日热点：废塑料变蛋白：最先买单的可能不是人，是猪",
       "tag": "数据",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917877.html?f=rss"
+      "source": "https://www.huxiu.com/article/4918232.html?f=rss"
     }
   ],
   "topicIdeas": [
     {
-      "title": "2026年，消费者的钱都花到哪里去了？",
-      "desc": "今日热点：2026年，消费者的钱都花到哪里去了？",
-      "tag": "618",
-      "type": "topic",
-      "category": "trend",
-      "time": "今日推荐"
-    },
-    {
-      "title": "中国商业的深层变局：人们正在重新定义消费的价值",
-      "desc": "今日热点：中国商业的深层变局：人们正在重新定义消费的价值",
+      "title": "语言系统越独特，人格魅力越强大",
+      "desc": "今日热点：语言系统越独特，人格魅力越强大",
       "tag": "研究",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "刚从古巴回来，我镜头里的港口被美国炸了",
-      "desc": "今日热点：刚从古巴回来，我镜头里的港口被美国炸了",
-      "tag": "数据",
+      "title": "股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解",
+      "desc": "今日热点：股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解",
+      "tag": "市场",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
     },
     {
-      "title": "总量调控之下：上海出租车新规为什么涉嫌行政垄断？",
-      "desc": "今日热点：总量调控之下：上海出租车新规为什么涉嫌行政垄断？",
-      "tag": "平台",
+      "title": "2027年国补最全解读：买手机的抓紧，买车的再等等",
+      "desc": "今日热点：2027年国补最全解读：买手机的抓紧，买车的再等等",
+      "tag": "电商",
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
@@ -151,55 +143,49 @@
       "type": "topic",
       "category": "trend",
       "time": "今日推荐"
+    },
+    {
+      "title": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
+      "desc": "今日热点：史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
+      "tag": "综合",
+      "type": "topic",
+      "category": "trend",
+      "time": "今日推荐"
     }
   ],
   "competitorNews": [
     {
-      "title": "开盘大涨100%，上海功率芯片公司港股敲钟，前中芯国际老兵创办",
-      "desc": "今日热点：开盘大涨100%，上海功率芯片公司港股敲钟，前中芯国际老兵创办",
+      "title": "国企改革的稀缺资源不是资本",
+      "desc": "今日热点：国企改革的稀缺资源不是资本",
       "tag": "上市",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917904.html?f=rss"
+      "source": "https://www.huxiu.com/article/4918228.html?f=rss"
     },
     {
-      "title": "汽车代工，困在第一代",
-      "desc": "今日热点：汽车代工，困在第一代",
+      "title": "未来的奔驰，可能不是“德国制造”了",
+      "desc": "今日热点：未来的奔驰，可能不是“德国制造”了",
       "tag": "财报",
       "time": "今日",
-      "source": "https://www.huxiu.com/article/4917837.html?f=rss"
+      "source": "https://www.huxiu.com/article/4918219.html?f=rss"
     },
     {
-      "title": "李斌夫妇，联手“收割”中产",
-      "desc": "今日热点：李斌夫妇，联手“收割”中产",
-      "tag": "上市",
-      "time": "今日",
-      "source": "https://www.huxiu.com/article/4917868.html?f=rss"
-    },
-    {
-      "title": "天味食品“吃定”坛坛香",
-      "desc": "今日热点：天味食品“吃定”坛坛香",
-      "tag": "上市",
-      "time": "今日",
-      "source": "https://www.huxiu.com/article/4917856.html?f=rss"
-    },
-    {
-      "title": "从四轮到两轮，这届打工人不再困在通勤里",
-      "desc": "今日热点：从四轮到两轮，这届打工人不再困在通勤里",
+      "title": "西贝第11个子品牌遇挫！贾国龙押注鲜羊店，为何仅撑了4个月？",
+      "desc": "今日热点：西贝第11个子品牌遇挫！贾国龙押注鲜羊店，为何仅撑了4个月？",
       "tag": "品牌",
       "time": "今日",
-      "source": "https://www.tmtpost.com/8255604.html"
+      "source": "https://www.tmtpost.com/8256435.html"
     }
   ],
   "contentMaterials": [
     {
-      "source": "2026年，消费者的钱都花到哪里去了？",
-      "hook": "你知道吗？2026年，消费者的钱都花到哪里去了？，背后藏着电商人必须看懂的信号。",
+      "source": "语言系统越独特，人格魅力越强大",
+      "hook": "你知道吗？语言系统越独特，人格魅力越强大，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊2026年，消费者的钱都花到哪里去了？，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊语言系统越独特，人格魅力越强大，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -213,21 +199,21 @@
         }
       ],
       "keyPoints": [
-        "核心：2026年，消费者的钱都花到哪里去了？",
+        "核心：语言系统越独特，人格魅力越强大",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
       "category": "trend"
     },
     {
-      "source": "中国商业的深层变局：人们正在重新定义消费的价值",
-      "hook": "你知道吗？中国商业的深层变局：人们正在重新定义消费的价值，背后藏着电商人必须看懂的信号。",
+      "source": "股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解",
+      "hook": "你知道吗？股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊中国商业的深层变局：人们正在重新定义消费的价值，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -241,21 +227,21 @@
         }
       ],
       "keyPoints": [
-        "核心：中国商业的深层变局：人们正在重新定义消费的价值",
+        "核心：股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
       "category": "trend"
     },
     {
-      "source": "刚从古巴回来，我镜头里的港口被美国炸了",
-      "hook": "你知道吗？刚从古巴回来，我镜头里的港口被美国炸了，背后藏着电商人必须看懂的信号。",
+      "source": "2027年国补最全解读：买手机的抓紧，买车的再等等",
+      "hook": "你知道吗？2027年国补最全解读：买手机的抓紧，买车的再等等，背后藏着电商人必须看懂的信号。",
       "angle": "从商家实战角度拆解这个热点对运营的影响",
       "script": [
         {
           "shot": "开场",
           "visual": "热点数据截图",
-          "voiceover": "今天聊刚从古巴回来，我镜头里的港口被美国炸了，这事跟每个做电商的都有关系。"
+          "voiceover": "今天聊2027年国补最全解读：买手机的抓紧，买车的再等等，这事跟每个做电商的都有关系。"
         },
         {
           "shot": "拆解",
@@ -269,35 +255,7 @@
         }
       ],
       "keyPoints": [
-        "核心：刚从古巴回来，我镜头里的港口被美国炸了",
-        "趋势：平台正在加码这个方向"
-      ],
-      "cta": "关注我，每天更新电商+AI的实战干货。",
-      "category": "trend"
-    },
-    {
-      "source": "总量调控之下：上海出租车新规为什么涉嫌行政垄断？",
-      "hook": "你知道吗？总量调控之下：上海出租车新规为什么涉嫌行政垄断？，背后藏着电商人必须看懂的信号。",
-      "angle": "从商家实战角度拆解这个热点对运营的影响",
-      "script": [
-        {
-          "shot": "开场",
-          "visual": "热点数据截图",
-          "voiceover": "今天聊总量调控之下：上海出租车新规为什么涉嫌行政垄断？，这事跟每个做电商的都有关系。"
-        },
-        {
-          "shot": "拆解",
-          "visual": "要点列表",
-          "voiceover": "三个关键点你必须知道……"
-        },
-        {
-          "shot": "落地",
-          "visual": "操作步骤",
-          "voiceover": "具体怎么用，我给你拆成三步走。"
-        }
-      ],
-      "keyPoints": [
-        "核心：总量调控之下：上海出租车新规为什么涉嫌行政垄断？",
+        "核心：2027年国补最全解读：买手机的抓紧，买车的再等等",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
@@ -326,6 +284,34 @@
       ],
       "keyPoints": [
         "核心：揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
+        "趋势：平台正在加码这个方向"
+      ],
+      "cta": "关注我，每天更新电商+AI的实战干货。",
+      "category": "trend"
+    },
+    {
+      "source": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
+      "hook": "你知道吗？史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了，背后藏着电商人必须看懂的信号。",
+      "angle": "从商家实战角度拆解这个热点对运营的影响",
+      "script": [
+        {
+          "shot": "开场",
+          "visual": "热点数据截图",
+          "voiceover": "今天聊史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了，这事跟每个做电商的都有关系。"
+        },
+        {
+          "shot": "拆解",
+          "visual": "要点列表",
+          "voiceover": "三个关键点你必须知道……"
+        },
+        {
+          "shot": "落地",
+          "visual": "操作步骤",
+          "voiceover": "具体怎么用，我给你拆成三步走。"
+        }
+      ],
+      "keyPoints": [
+        "核心：史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
         "趋势：平台正在加码这个方向"
       ],
       "cta": "关注我，每天更新电商+AI的实战干货。",
