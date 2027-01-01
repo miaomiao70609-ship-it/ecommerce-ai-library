@@ -1,7 +1,7 @@
 // 电商+AI 内容库 · 每日动态 Feed（自动生成，勿手改）
-// 生成时间: 2027-01-01 14:09 (Asia/Shanghai)
+// 生成时间: 2027-01-02 03:39 (Asia/Shanghai)
 window.DAILY_FEED = {
-  "lastUpdate": "2027-01-01 14:09",
+  "lastUpdate": "2027-01-02 03:39",
   "hotTopics": [
     {
       "title": "雷军回应：目前没有造火箭的计划；iPhone 20 Pro 四曲面玻璃盖板曝光；京东上线「语音支付」功能",
@@ -85,6 +85,20 @@ window.DAILY_FEED = {
       "source": "http://www.geekpark.net/news/375911"
     },
     {
+      "title": "算力美元：美元霸权的新形态，私人信用的新风险",
+      "desc": "今日热点：算力美元：美元霸权的新形态，私人信用的新风险",
+      "tag": "数据",
+      "time": "今日",
+      "source": "https://www.huxiu.com/article/4919170.html?f=rss"
+    },
+    {
+      "title": "交通运维进入结果付费时代，但合同还没完全跑通",
+      "desc": "今日热点：交通运维进入结果付费时代，但合同还没完全跑通",
+      "tag": "数据",
+      "time": "今日",
+      "source": "https://www.huxiu.com/article/4919163.html?f=rss"
+    },
+    {
       "title": "雷军：中国手机是「最离谱」的市场；宇树机器人正式上岗汽配产线；国产全球限量「蝙蝠战车」亮相，1 月 8 日上市｜极客早知道",
       "desc": "今日热点：雷军：中国手机是「最离谱」的市场；宇树机器人正式上岗汽配产线；国产全球限量「蝙蝠战车」亮相，1 月 8 日上市｜极客早知道",
       "tag": "数据",
@@ -97,20 +111,6 @@ window.DAILY_FEED = {
       "tag": "数据",
       "time": "今日",
       "source": "http://www.geekpark.net/news/375959"
-    },
-    {
-      "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
-      "desc": "今日热点：iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
-      "tag": "数据",
-      "time": "今日",
-      "source": "http://www.geekpark.net/news/376182"
-    },
-    {
-      "title": "苹果韩国官网承认应用商店存在违法行为；传京东 20 亿元支援追觅，半月前敲定；美国议员提议：禁止人工智能模型结婚｜极客早知道",
-      "desc": "今日热点：苹果韩国官网承认应用商店存在违法行为；传京东 20 亿元支援追觅，半月前敲定；美国议员提议：禁止人工智能模型结婚｜极客早知道",
-      "tag": "数据",
-      "time": "今日",
-      "source": "http://www.geekpark.net/news/375797"
     }
   ],
   "topicIdeas": [
@@ -156,6 +156,13 @@ window.DAILY_FEED = {
     }
   ],
   "competitorNews": [
+    {
+      "title": "造车六年，富士康交了多少学费？",
+      "desc": "今日热点：造车六年，富士康交了多少学费？",
+      "tag": "财报",
+      "time": "今日",
+      "source": "https://www.huxiu.com/article/4919167.html?f=rss"
+    },
     {
       "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
       "desc": "今日热点：早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
